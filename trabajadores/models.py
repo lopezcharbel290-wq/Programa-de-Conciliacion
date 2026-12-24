@@ -5,12 +5,12 @@ from django.core.validators import RegexValidator
 #Creación de validadores 
 #Primer texto es el molde, el segundo el mensaje que vera la contadora si se equivoca
 validar_nss = RegexValidator(r"^\d{11}$", "El NSS debe tener exactamente 11 digitos.")
-validar_curp = RegexValidator(r"^[A-Z0-9]{18}$", "El CURP debe tener 18 caracteres (letras mayúsculas y números")
+validar_curp = RegexValidator(r"^[A-Z0-9]{18}$", "El CURP debe tener 18 caracteres (letras mayúsculas y números)")
 validar_rfc = RegexValidator(r"^[A-Z]{4}\d{6}[A-Z0-9]{3}$", "El RFC debe tener 4 letras, 6 dígitos y 3 caracteres de homoclave")
 # Tabla 1: Datos de los trabajadores
 class Trabajador(models.Model): #Forma de decir, esta es un tabla de "trabajadores"
 
-    #Tipos de estaos posibles para la tabla
+    #Tipos de estados posibles para la tabla
     ESTADOS = [
         ("activo", "Activo"),
         ("baja", "Baja"),
