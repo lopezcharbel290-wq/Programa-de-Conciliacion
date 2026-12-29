@@ -51,4 +51,7 @@ class ArchivoCargado(models.Model):
     def __str__(self):
         return f"{self.tipo} ({self.periodo}) ({self.fecha_carga}) ({self.subido_por})"
 
+    class Meta:
+            verbose_name =  "Archivo Cargado"
+            verbose_name_plural = "Archivos Cargados"
 

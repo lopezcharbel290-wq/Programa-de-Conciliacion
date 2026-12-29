@@ -29,3 +29,7 @@ class Trabajador(models.Model): #Forma de decir, esta es un tabla de "trabajador
     #Funcion para que cada trabajador se muestre con nombre y NSS 
     def __str__(self):
         return f"{self.nombre} ({self.nss})"
+
+    class Meta:
+        verbose_name =  "Trabajador"
+        verbose_name_plural = "Trabajadores"
